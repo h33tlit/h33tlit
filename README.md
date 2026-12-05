@@ -19,12 +19,6 @@ Before that I spent years breaking things for a living: bug bounties since 2017,
 
 <img src="assets/stats.webp" alt="300+ companies acknowledged, 3 Apple CVEs, OSCP first attempt, 3,500+ HackerOne reputation" width="100%">
 
-### On stage
-
-<a href="https://jubaeralnazi.com"><img src="assets/talks.webp" alt="Talks at GovWare, GITEX and OWASP AppSec Days" width="100%"></a>
-
-GovWare Singapore · GITEX GLOBAL Dubai · GITEX ASIA Singapore · OWASP AppSec Days · NTU · Battle of Hackers APU
-
 ### Open source
 
 <p align="center">
