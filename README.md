@@ -36,17 +36,18 @@ New posts land on the [newsletter](https://jubaeralnazi.substack.com) first.
 
 ### Open source
 
-| Project | What it does |
-| --- | --- |
-| [portfolio](https://github.com/h33tlit/portfolio) | The comic-story site behind jubaeralnazi.com. Static HTML, JSON-driven blog, no framework. |
-| [Jbin-website-secret-scraper](https://github.com/h33tlit/Jbin-website-secret-scraper) | Collects every URL and JS file on a site and pulls out leaked secrets, with custom regex and a report |
-| [secret-regex-list](https://github.com/h33tlit/secret-regex-list) | Copy-paste regex list for spotting API keys, tokens and private keys |
-| [Parameter-Reflect-Finder](https://github.com/h33tlit/Parameter-Reflect-Finder) | Finds reflected parameters worth testing for XSS and open redirects, using Wayback and AlienVault URLs |
-| [BullDIR](https://github.com/h33tlit/BullDIR) | Fast hidden directory and file scanner, written in Go |
-| [Nuclei-and-Subfinder-API](https://github.com/h33tlit/Nuclei-and-Subfinder-API) | Self-hosted web API around Nuclei and Subfinder to plug scanning into other apps |
-| [Youtube-Hacking](https://github.com/h33tlit/Youtube-Hacking) | Generates videos and schedules uploads to YouTube automatically |
-| [Web-Pentest-MindMap](https://github.com/h33tlit/Web-Pentest-MindMap) | Web pentest methodology as a mind map |
-| [Security-Fundamentals](https://github.com/h33tlit/Security-Fundamentals) | Notes on TLS and other core security concepts |
+<p align="center">
+  <a href="https://github.com/h33tlit/secret-regex-list"><img src="assets/pj0.webp" width="32%" alt="secret-regex-list"></a>
+  <a href="https://github.com/h33tlit/Jbin-website-secret-scraper"><img src="assets/pj1.webp" width="32%" alt="Jbin-website-secret-scraper"></a>
+  <a href="https://github.com/h33tlit/Nuclei-and-Subfinder-API"><img src="assets/pj2.webp" width="32%" alt="Nuclei-and-Subfinder-API"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/h33tlit/SniffCon-Ultimate-Recon-Dashboard-For-Bug-Bounty-And-Pentesting"><img src="assets/pj3.webp" width="32%" alt="SniffCon-Ultimate-Recon-Dashboard-For-Bug-Bounty-And-Pentesting"></a>
+  <a href="https://github.com/h33tlit/Parameter-Reflect-Finder"><img src="assets/pj4.webp" width="32%" alt="Parameter-Reflect-Finder"></a>
+  <a href="https://github.com/h33tlit/BullDIR"><img src="assets/pj5.webp" width="32%" alt="BullDIR"></a>
+</p>
+
+This site itself is open too: **[h33tlit/portfolio](https://github.com/h33tlit/portfolio)** is the comic-story site behind jubaeralnazi.com. Static HTML, a JSON-driven blog, no framework.
 
 ### Talk to me
 
