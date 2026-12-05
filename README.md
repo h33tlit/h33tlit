@@ -1,63 +1,53 @@
-# <p align="center">🛡️ Jubaer Alnazi | AI & Cybersecurity Architect 🤖</p>
+<a href="https://jubaeralnazi.com"><img src="assets/banner.webp" alt="Jubaer Alnazi: security researcher and founder of Axiler" width="100%"></a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=h33tlit&label=System%20Accesses&color=0e75b6&style=flat-square" alt="h33tlit" />
-  <a href="https://linkedin.com/in/alnazi-h33t"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://twitter.com/h33tjubaer"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=flat-square&logo=Twitter&logoColor=white"></a>
+  <a href="https://jubaeralnazi.com"><img src="https://img.shields.io/badge/jubaeralnazi.com-0b0a11?style=flat-square&logo=googlechrome&logoColor=ff6b1f" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/alnazi-h33t/"><img src="https://img.shields.io/badge/LinkedIn-0b0a11?style=flat-square&logo=linkedin&logoColor=5cc8bf" alt="LinkedIn"></a>
+  <a href="https://jubaeralnazi.substack.com"><img src="https://img.shields.io/badge/Newsletter-0b0a11?style=flat-square&logo=substack&logoColor=ff6b1f" alt="Substack"></a>
+  <a href="https://hackerone.com/h33tjev?type=user"><img src="https://img.shields.io/badge/HackerOne-0b0a11?style=flat-square&logo=hackerone&logoColor=ece8df" alt="HackerOne"></a>
+  <a href="https://www.youtube.com/@jubaeratinfosec"><img src="https://img.shields.io/badge/YouTube-0b0a11?style=flat-square&logo=youtube&logoColor=ff3b3b" alt="YouTube"></a>
+  <a href="https://axiler.com"><img src="https://img.shields.io/badge/Axiler-0b0a11?style=flat-square&logoColor=ece8df" alt="Axiler"></a>
 </p>
 
----
+### Now
 
-### 🚀 Active Deployments
-I am currently engineering at the intersection of **Generative AI** and **Autonomous Security**.
+I run **[Axiler](https://axiler.com)** in Singapore. We connect security context, agentic AI and human oversight so application security goes from discovery to verified remediation, not just another alert queue.
 
-* 🏢 **Founder @ Axiler** | Building the next generation of AI-driven solutions.
-* 🎯 **Volunteer @ [CyberInterviewPrep.com](https://cyberinterviewprep.com)** | An AI-powered platform revolutionizing cybersecurity career readiness.
+Before that I spent years breaking things for a living: bug bounties since 2017, red team work, and research that ended up in Apple's security notes.
 
----
+### Track record
 
-### 🛠️ Technical Arsenal (The "Heavy" Stack)
+<img src="assets/stats.webp" alt="300+ companies acknowledged, 3 Apple CVEs, OSCP first attempt, 3,500+ HackerOne reputation" width="100%">
 
-#### 🤖 Artificial Intelligence & LLMs
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vector_DB-Pinecone-000000?style=for-the-badge" />
-</p>
+### On stage
 
-#### 🔐 Cybersecurity & Automation
-<p align="left">
-  <img src="https://img.shields.io/badge/PenTesting-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud_Security-005571?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Automation-SOAR-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</p>
+<a href="https://jubaeralnazi.com"><img src="assets/talks.webp" alt="Talks at GovWare, GITEX and OWASP AppSec Days" width="100%"></a>
 
----
+GovWare Singapore · GITEX GLOBAL Dubai · GITEX ASIA Singapore · OWASP AppSec Days · NTU · Battle of Hackers APU
 
-### 📊 System Analytics & Contribution Heatmap
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=h33tlit&theme=tokyonight&show_icons=true&count_private=true&include_all_commits=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=h33tlit&theme=tokyonight&layout=compact" />
-</p>
+### Writing
 
-<p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=h33tlit&theme=tokyonight&hide_border=false" />
-</p>
+<a href="https://jubaeralnazi.com/blog"><img src="assets/writing.webp" alt="Latest posts" width="100%"></a>
 
----
+- [How to Train a Cyber Model on Your Own Lab](https://jubaeralnazi.com/blog/train-a-cyber-model-on-your-own-lab): SFT and RL on verified vulnerability findings
+- [The Unsubscribe Tragedy](https://jubaeralnazi.com/blog/unsubscribe-tragedy): how one button put 500K+ tokens on Bing
 
-### 📑 Latest Intelligence
-* 👨‍💻 **Technical Writeups:** [jubaeralnazi.com](https://jubaeralnazi.com)
-* 🔭 **Open Source:** Actively contributing to LLM orchestration and security monitoring tools.
-* 💬 **Let's Talk:** AI Agents, RAG Pipelines, SaaS Architecture, or Cloud Exploitation.
+New posts land on the [newsletter](https://jubaeralnazi.substack.com) first.
 
----
+### Open source
 
-### ⚡ Operational Status
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=h33tlit&theme=tokyonight&bg_color=000000&hide_border=true" width="100%" />
-</p>
+| Project | What it does |
+| --- | --- |
+| [portfolio](https://github.com/h33tlit/portfolio) | The comic-story site behind jubaeralnazi.com. Static HTML, JSON-driven blog, no framework. |
+| [Jbin-website-secret-scraper](https://github.com/h33tlit/Jbin-website-secret-scraper) | Collects every URL and JS file on a site and pulls out leaked secrets, with custom regex and a report |
+| [secret-regex-list](https://github.com/h33tlit/secret-regex-list) | Copy-paste regex list for spotting API keys, tokens and private keys |
+| [Parameter-Reflect-Finder](https://github.com/h33tlit/Parameter-Reflect-Finder) | Finds reflected parameters worth testing for XSS and open redirects, using Wayback and AlienVault URLs |
+| [BullDIR](https://github.com/h33tlit/BullDIR) | Fast hidden directory and file scanner, written in Go |
+| [Nuclei-and-Subfinder-API](https://github.com/h33tlit/Nuclei-and-Subfinder-API) | Self-hosted web API around Nuclei and Subfinder to plug scanning into other apps |
+| [Youtube-Hacking](https://github.com/h33tlit/Youtube-Hacking) | Generates videos and schedules uploads to YouTube automatically |
+| [Web-Pentest-MindMap](https://github.com/h33tlit/Web-Pentest-MindMap) | Web pentest methodology as a mind map |
+| [Security-Fundamentals](https://github.com/h33tlit/Security-Fundamentals) | Notes on TLS and other core security concepts |
+
+### Talk to me
+
+Speaking, interviews or advising: the contact form on [jubaeralnazi.com](https://jubaeralnazi.com/#contact). Everything else: [LinkedIn](https://www.linkedin.com/in/alnazi-h33t/).
