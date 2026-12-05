@@ -47,7 +47,7 @@ New posts land on the [newsletter](https://jubaeralnazi.substack.com) first.
   <a href="https://github.com/h33tlit/BullDIR"><img src="assets/pj5.webp" width="32%" alt="BullDIR"></a>
 </p>
 
-This site itself is open too: **[h33tlit/portfolio](https://github.com/h33tlit/portfolio)** is the comic-story site behind jubaeralnazi.com. Static HTML, a JSON-driven blog, no framework.
+This site itself is open too: **[interactive-portfolio-template](https://github.com/h33tlit/interactive-portfolio-template)** is the comic-story site behind jubaeralnazi.com, free to use as your own portfolio. Static HTML, a JSON-driven blog, no framework.
 
 ### Talk to me
 
