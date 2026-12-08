@@ -13,6 +13,6 @@
 <rect x=".5" y=".5" width="399" height="179" rx="18" fill="#16141f" stroke="rgba(255,107,31,.45)"/>
 <rect x=".5" y=".5" width="399" height="179" rx="18" fill="url(#g)"/>
 <text class="k" x="24" y="36">REGEX</text>
-<text class="s" x="376" y="36" text-anchor="end">★ 734<tspan class="m">  ·  ⑂ 69</tspan></text>
+<text class="s" x="376" y="36" text-anchor="end">★ 733<tspan class="m">  ·  ⑂ 68</tspan></text>
 <text class="t" x="24" y="84">secret-regex-list</text><text class="d" x="24" y="118">Copy-paste regex for spotting leaked API</text><text class="d" x="24" y="139">keys, tokens and private keys.</text>
 <circle cx="372" cy="154" r="5" fill="#ff6b1f"/></svg>

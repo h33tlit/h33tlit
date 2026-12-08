@@ -13,6 +13,6 @@
 <rect x=".5" y=".5" width="399" height="179" rx="18" fill="#16141f" stroke="rgba(236,232,223,.1)"/>
 
 <text class="k" x="24" y="36">PYTHON</text>
-<text class="s" x="376" y="36" text-anchor="end">★ 181<tspan class="m">  ·  ⑂ 31</tspan></text>
+<text class="s" x="376" y="36" text-anchor="end">★ 180<tspan class="m">  ·  ⑂ 31</tspan></text>
 <text class="t" x="24" y="84">Jbin-website-secret-scraper</text><text class="d" x="24" y="118">Crawls every URL and JS file on a site and</text><text class="d" x="24" y="139">pulls out exposed secrets.</text>
 <circle cx="372" cy="154" r="5" fill="#3572A5"/></svg>
